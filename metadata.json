@@ -1,0 +1,5 @@
+{
+  "name": "Frog Jump — The Minimum Energy Path",
+  "description": "An interactive algorithm visualization game where you guide a frog across stones to discover optimal paths using Dynamic Programming concepts.",
+  "requestFramePermissions": []
+}
